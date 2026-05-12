@@ -13,7 +13,7 @@ parse_log + wrap_train 一键训练追踪，适用于 GRAPES/CLDAS 降尺度项�
 ## 快速开始
 
 ```bash
-git clone https://github.com/1710945166/downscaling-tracker.git
+git clone https://github.com/J1I1E/downscaling-tracker.git
 cd downscaling-tracker
 
 # 部署到项目
